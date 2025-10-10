@@ -44,7 +44,7 @@ int main() {
         data2 = askForInput("Type in second string of data: ");
     }
     int size, same = 0, diff = 0;
-    data1.size() >= data2.size() ? size = data1.size() - 1 : size = data2.size() - 1;
+    data1.size() >= data2.size() ? size = data1.size() : size = data2.size();
     for (int i = 0; i < size; i++) {
         //add protection for out of scope;
         std::cout << data1[i] << "?=" << data2[i] << ": ";
